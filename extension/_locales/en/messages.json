@@ -1,0 +1,231 @@
+{
+	"extName": {
+		"message": "Postfix Admin Alias"
+	},
+	"extDescription": {
+		"message": "Create email aliases in Postfix Admin right from the toolbar."
+	},
+	"actionTitle": {
+		"message": "Create alias"
+	},
+	"setupText": {
+		"message": "Set up the connection to Postfix Admin first."
+	},
+	"openSettings": {
+		"message": "Open settings"
+	},
+	"settings": {
+		"message": "Settings"
+	},
+	"labelName": {
+		"message": "Name"
+	},
+	"placeholderName": {
+		"message": "name"
+	},
+	"labelDomain": {
+		"message": "Domain"
+	},
+	"labelForwardTo": {
+		"message": "Forward to"
+	},
+	"placeholderForwardTo": {
+		"message": "Default from Postfix Admin"
+	},
+	"copyAddress": {
+		"message": "Copy address"
+	},
+	"loading": {
+		"message": "Loading …"
+	},
+	"forwardsTo": {
+		"message": "Forwards to $TARGETS$",
+		"placeholders": {
+			"targets": {
+				"content": "$1"
+			}
+		}
+	},
+	"noTargets": {
+		"message": "Has no forwarding target."
+	},
+	"missingTargets": {
+		"message": "Does not forward to $TARGETS$.",
+		"placeholders": {
+			"targets": {
+				"content": "$1"
+			}
+		}
+	},
+	"aliasExists": {
+		"message": "$ADDRESS$ already exists.",
+		"placeholders": {
+			"address": {
+				"content": "$1"
+			}
+		}
+	},
+	"aliasCreated": {
+		"message": "Created $ADDRESS$.",
+		"placeholders": {
+			"address": {
+				"content": "$1"
+			}
+		}
+	},
+	"creating": {
+		"message": "Creating $ADDRESS$ …",
+		"placeholders": {
+			"address": {
+				"content": "$1"
+			}
+		}
+	},
+	"copied": {
+		"message": "Copied to the clipboard."
+	},
+	"noHostPermission": {
+		"message": "The extension may not access Postfix Admin yet. Save the settings again to grant access."
+	},
+	"createdFor": {
+		"message": "Created for $HOST$",
+		"placeholders": {
+			"host": {
+				"content": "$1"
+			}
+		}
+	},
+	"optionsTitle": {
+		"message": "Postfix Admin Alias Settings"
+	},
+	"legendConnection": {
+		"message": "Connection"
+	},
+	"labelUrl": {
+		"message": "Postfix Admin URL"
+	},
+	"hintUrl": {
+		"message": "The address you use to open Postfix Admin in the browser."
+	},
+	"labelUsername": {
+		"message": "Admin username"
+	},
+	"labelPassword": {
+		"message": "Password"
+	},
+	"hintPassword": {
+		"message": "Stored in Safari's local extension storage on this Mac. Accounts with two-factor authentication are not supported."
+	},
+	"legendNewAliases": {
+		"message": "New aliases"
+	},
+	"labelDefaultDomain": {
+		"message": "Default domain"
+	},
+	"hintDefaultDomain": {
+		"message": "Preselected in the popup. Available domains are loaded from Postfix Admin when you save."
+	},
+	"hintForwardTo": {
+		"message": "One address per line. If left empty, the default target stored in Postfix Admin is used."
+	},
+	"saveAndTest": {
+		"message": "Save and test connection"
+	},
+	"connecting": {
+		"message": "Connecting to Postfix Admin …"
+	},
+	"savedNoPermission": {
+		"message": "Settings saved, but the extension may not access $HOST$. Allow it in Safari's extension settings.",
+		"placeholders": {
+			"host": {
+				"content": "$1"
+			}
+		}
+	},
+	"connectedDomainNotAllowed": {
+		"message": "Connected, but you may not create aliases in $DOMAIN$. Available: $DOMAINS$.",
+		"placeholders": {
+			"domain": {
+				"content": "$1"
+			},
+			"domains": {
+				"content": "$2"
+			}
+		}
+	},
+	"connected": {
+		"message": "Connected as $USER$. Available domains: $DOMAINS$.",
+		"placeholders": {
+			"user": {
+				"content": "$1"
+			},
+			"domains": {
+				"content": "$2"
+			}
+		}
+	},
+	"connectionFailed": {
+		"message": "Settings saved, but the connection failed: $ERROR$",
+		"placeholders": {
+			"error": {
+				"content": "$1"
+			}
+		}
+	},
+	"errorUrlInvalid": {
+		"message": "The Postfix Admin URL is not valid."
+	},
+	"errorUrlProtocol": {
+		"message": "The Postfix Admin URL must start with http:// or https://."
+	},
+	"errorNetwork": {
+		"message": "Could not reach Postfix Admin at $URL$ ($ERROR$). Check the URL and that the extension may access this website.",
+		"placeholders": {
+			"url": {
+				"content": "$1"
+			},
+			"error": {
+				"content": "$2"
+			}
+		}
+	},
+	"errorHttp": {
+		"message": "Postfix Admin responded with HTTP $STATUS$.",
+		"placeholders": {
+			"status": {
+				"content": "$1"
+			}
+		}
+	},
+	"errorNoLoginForm": {
+		"message": "No Postfix Admin login form found at $URL$.",
+		"placeholders": {
+			"url": {
+				"content": "$1"
+			}
+		}
+	},
+	"errorMfa": {
+		"message": "This account uses two-factor authentication, which the extension does not support. Use an admin account without TOTP."
+	},
+	"errorLogin": {
+		"message": "Login to Postfix Admin failed."
+	},
+	"errorNoAliasForm": {
+		"message": "Postfix Admin did not show the form to add an alias. Is this an admin account?"
+	},
+	"errorDomain": {
+		"message": "You may not create aliases in the domain $DOMAIN$.",
+		"placeholders": {
+			"domain": {
+				"content": "$1"
+			}
+		}
+	},
+	"errorNoTarget": {
+		"message": "There is no forwarding target. Set one in the extension settings."
+	},
+	"errorNotCreated": {
+		"message": "Postfix Admin did not create the alias."
+	}
+}

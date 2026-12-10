@@ -1,0 +1,113 @@
+:root {
+	--background: #fff;
+	--surface: #f5f5f7;
+	--text: #1d1d1f;
+	--text-muted: #6e6e73;
+	--border: #d2d2d7;
+	--accent: #0071e3;
+	--accent-text: #fff;
+	--success: #1a7f37;
+	--warning: #9a6700;
+	--error: #cf222e;
+	--radius: 6px;
+
+	color-scheme: light dark;
+	font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--background: #1e1e1e;
+		--surface: #2c2c2e;
+		--text: #f5f5f7;
+		--text-muted: #a1a1a6;
+		--border: #48484a;
+		--accent: #0a84ff;
+		--success: #3fb950;
+		--warning: #d29922;
+		--error: #ff7b72;
+	}
+}
+
+* {
+	box-sizing: border-box;
+}
+
+/* don't let display rules override the hidden attribute */
+[hidden] {
+	display: none !important;
+}
+
+body {
+	margin: 0;
+	background: var(--background);
+	color: var(--text);
+}
+
+input,
+select,
+textarea,
+button {
+	font: inherit;
+	color: inherit;
+}
+
+input,
+select,
+textarea {
+	min-width: 0;
+	padding: 6px 8px;
+	border: 1px solid var(--border);
+	border-radius: var(--radius);
+	background: var(--background);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 2px solid var(--accent);
+	outline-offset: -1px;
+}
+
+button.primary {
+	padding: 6px 14px;
+	border: 0;
+	border-radius: var(--radius);
+	background: var(--accent);
+	color: var(--accent-text);
+	cursor: pointer;
+}
+
+button.primary:disabled {
+	opacity: .6;
+	cursor: default;
+}
+
+button.link {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--accent);
+	cursor: pointer;
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+[data-state="success"] .message {
+	color: var(--success);
+}
+
+[data-state="warning"] .message {
+	color: var(--warning);
+}
+
+[data-state="error"] .message {
+	color: var(--error);
+}

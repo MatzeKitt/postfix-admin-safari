@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="color-scheme" content="light dark">
+	<title data-i18n="optionsTitle">Postfix Admin Alias Settings</title>
+	<link rel="stylesheet" href="../shared.css">
+	<link rel="stylesheet" href="options.css">
+	<script type="module" src="options.js"></script>
+</head>
+<body>
+	<main>
+		<h1 data-i18n="extName">Postfix Admin Alias</h1>
+
+		<form id="settings">
+			<fieldset>
+				<legend data-i18n="legendConnection">Connection</legend>
+
+				<label for="url" data-i18n="labelUrl">Postfix Admin URL</label>
+				<input id="url" name="url" type="url" required placeholder="https://mail.example.com/postfixadmin/">
+				<p class="hint" data-i18n="hintUrl">The address you use to open Postfix Admin in the browser.</p>
+
+				<label for="username" data-i18n="labelUsername">Admin username</label>
+				<input id="username" name="username" type="text" required autocomplete="username" autocapitalize="off" spellcheck="false">
+
+				<label for="password" data-i18n="labelPassword">Password</label>
+				<input id="password" name="password" type="password" required autocomplete="current-password">
+				<p class="hint" data-i18n="hintPassword">Stored in Safari's local extension storage on this Mac. Accounts with two-factor authentication are not supported.</p>
+			</fieldset>
+
+			<fieldset>
+				<legend data-i18n="legendNewAliases">New aliases</legend>
+
+				<label for="default-domain" data-i18n="labelDefaultDomain">Default domain</label>
+				<input id="default-domain" name="defaultDomain" type="text" list="domain-list" autocapitalize="off" spellcheck="false">
+				<datalist id="domain-list"></datalist>
+				<p class="hint" data-i18n="hintDefaultDomain">Preselected in the popup. Available domains are loaded from Postfix Admin when you save.</p>
+
+				<label for="forward-to" data-i18n="labelForwardTo">Forward to</label>
+				<textarea id="forward-to" name="forwardTo" rows="3" autocapitalize="off" spellcheck="false" placeholder="me@example.com"></textarea>
+				<p class="hint" data-i18n="hintForwardTo">One address per line. If left empty, the default target stored in Postfix Admin is used.</p>
+			</fieldset>
+
+			<div class="actions">
+				<button type="submit" class="primary" id="save" data-i18n="saveAndTest">Save and test connection</button>
+			</div>
+		</form>
+
+		<div id="status" role="status" aria-live="polite" hidden>
+			<p class="message"></p>
+		</div>
+	</main>
+</body>
+</html>

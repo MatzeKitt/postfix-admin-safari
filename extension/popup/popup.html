@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="color-scheme" content="light dark">
+	<title data-i18n="actionTitle">Create alias</title>
+	<link rel="stylesheet" href="../shared.css">
+	<link rel="stylesheet" href="popup.css">
+	<script type="module" src="popup.js"></script>
+</head>
+<body>
+	<main>
+		<section id="setup" hidden>
+			<p data-i18n="setupText">Set up the connection to Postfix Admin first.</p>
+			<button type="button" class="primary" data-open-settings data-i18n="openSettings">Open settings</button>
+		</section>
+
+		<form id="alias-form" hidden>
+			<label class="visually-hidden" for="localpart" data-i18n="labelName">Name</label>
+			<label class="visually-hidden" for="domain" data-i18n="labelDomain">Domain</label>
+			<div class="address">
+				<input id="localpart" name="localpart" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" required pattern="[A-Za-z0-9._+\-]+" placeholder="name" data-i18n-placeholder="placeholderName">
+				<span class="at" aria-hidden="true">@</span>
+				<select id="domain" name="domain" required></select>
+			</div>
+			<div class="field">
+				<label for="forward-to" data-i18n="labelForwardTo">Forward to</label>
+				<input id="forward-to" name="forwardTo" type="email" multiple autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Default from Postfix Admin" data-i18n-placeholder="placeholderForwardTo">
+			</div>
+			<button type="submit" class="primary" id="submit" data-i18n="actionTitle">Create alias</button>
+		</form>
+
+		<div id="status" role="status" aria-live="polite" hidden>
+			<p class="message"></p>
+			<ul class="details"></ul>
+			<button type="button" class="link" id="copy" hidden data-i18n="copyAddress">Copy address</button>
+		</div>
+	</main>
+
+	<footer hidden>
+		<button type="button" class="link" data-open-settings data-i18n="settings">Settings</button>
+	</footer>
+</body>
+</html>

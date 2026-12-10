@@ -1,0 +1,95 @@
+/* match the background of Safari's popovers */
+@media (prefers-color-scheme: dark) {
+	:root {
+		--background: #3a3c40;
+		--surface: rgba(0, 0, 0, .18);
+		--border: rgba(255, 255, 255, .18);
+		--text-muted: #dcdcdf;
+		--success: #7ee787;
+		--warning: #f2cc60;
+		--error: #ffa198;
+	}
+
+	input,
+	select {
+		background: rgba(0, 0, 0, .2);
+	}
+
+	button.link {
+		color: #9fd0ff;
+	}
+}
+
+body {
+	width: 360px;
+}
+
+main {
+	display: grid;
+	gap: 12px;
+	padding: 14px;
+}
+
+form {
+	display: grid;
+	gap: 10px;
+}
+
+.address {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+	align-items: center;
+	gap: 4px;
+}
+
+.at {
+	color: var(--text-muted);
+}
+
+.field {
+	display: grid;
+	gap: 2px;
+}
+
+.field label {
+	color: var(--text-muted);
+	font-size: 12px;
+}
+
+#status {
+	padding: 8px 10px;
+	border-radius: var(--radius);
+	background: var(--surface);
+}
+
+#status .message {
+	margin: 0;
+	font-weight: 600;
+	overflow-wrap: anywhere;
+}
+
+#status .details {
+	margin: 4px 0 0;
+	padding: 0;
+	list-style: none;
+	color: var(--text-muted);
+	overflow-wrap: anywhere;
+}
+
+#status .details:empty {
+	display: none;
+}
+
+#status #copy {
+	margin-top: 6px;
+}
+
+#setup p {
+	margin: 0 0 10px;
+}
+
+footer {
+	padding: 8px 14px;
+	border-top: 1px solid var(--border);
+	text-align: right;
+}

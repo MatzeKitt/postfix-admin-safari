@@ -1,0 +1,231 @@
+{
+	"extName": {
+		"message": "Postfix Admin Alias"
+	},
+	"extDescription": {
+		"message": "Erstelle E-Mail-Aliasse in Postfix Admin direkt aus der Symbolleiste."
+	},
+	"actionTitle": {
+		"message": "Alias erstellen"
+	},
+	"setupText": {
+		"message": "Richte zuerst die Verbindung zu Postfix Admin ein."
+	},
+	"openSettings": {
+		"message": "Einstellungen öffnen"
+	},
+	"settings": {
+		"message": "Einstellungen"
+	},
+	"labelName": {
+		"message": "Name"
+	},
+	"placeholderName": {
+		"message": "name"
+	},
+	"labelDomain": {
+		"message": "Domain"
+	},
+	"labelForwardTo": {
+		"message": "Weiterleiten an"
+	},
+	"placeholderForwardTo": {
+		"message": "Standard aus Postfix Admin"
+	},
+	"copyAddress": {
+		"message": "Adresse kopieren"
+	},
+	"loading": {
+		"message": "Wird geladen …"
+	},
+	"forwardsTo": {
+		"message": "Leitet weiter an $TARGETS$",
+		"placeholders": {
+			"targets": {
+				"content": "$1"
+			}
+		}
+	},
+	"noTargets": {
+		"message": "Hat kein Weiterleitungsziel."
+	},
+	"missingTargets": {
+		"message": "Leitet nicht an $TARGETS$ weiter.",
+		"placeholders": {
+			"targets": {
+				"content": "$1"
+			}
+		}
+	},
+	"aliasExists": {
+		"message": "$ADDRESS$ existiert bereits.",
+		"placeholders": {
+			"address": {
+				"content": "$1"
+			}
+		}
+	},
+	"aliasCreated": {
+		"message": "$ADDRESS$ wurde erstellt.",
+		"placeholders": {
+			"address": {
+				"content": "$1"
+			}
+		}
+	},
+	"creating": {
+		"message": "$ADDRESS$ wird erstellt …",
+		"placeholders": {
+			"address": {
+				"content": "$1"
+			}
+		}
+	},
+	"copied": {
+		"message": "In die Zwischenablage kopiert."
+	},
+	"noHostPermission": {
+		"message": "Die Erweiterung darf noch nicht auf Postfix Admin zugreifen. Speichere die Einstellungen erneut, um den Zugriff zu erlauben."
+	},
+	"createdFor": {
+		"message": "Erstellt für $HOST$",
+		"placeholders": {
+			"host": {
+				"content": "$1"
+			}
+		}
+	},
+	"optionsTitle": {
+		"message": "Einstellungen für Postfix Admin Alias"
+	},
+	"legendConnection": {
+		"message": "Verbindung"
+	},
+	"labelUrl": {
+		"message": "Postfix-Admin-URL"
+	},
+	"hintUrl": {
+		"message": "Die Adresse, unter der du Postfix Admin im Browser öffnest."
+	},
+	"labelUsername": {
+		"message": "Admin-Benutzername"
+	},
+	"labelPassword": {
+		"message": "Passwort"
+	},
+	"hintPassword": {
+		"message": "Wird im lokalen Erweiterungsspeicher von Safari auf diesem Mac gespeichert. Konten mit Zwei-Faktor-Authentifizierung werden nicht unterstützt."
+	},
+	"legendNewAliases": {
+		"message": "Neue Aliasse"
+	},
+	"labelDefaultDomain": {
+		"message": "Standard-Domain"
+	},
+	"hintDefaultDomain": {
+		"message": "Ist im Pop-up vorausgewählt. Die verfügbaren Domains werden beim Speichern aus Postfix Admin geladen."
+	},
+	"hintForwardTo": {
+		"message": "Eine Adresse pro Zeile. Ist das Feld leer, wird das in Postfix Admin gespeicherte Standardziel verwendet."
+	},
+	"saveAndTest": {
+		"message": "Speichern und Verbindung testen"
+	},
+	"connecting": {
+		"message": "Verbindung zu Postfix Admin wird hergestellt …"
+	},
+	"savedNoPermission": {
+		"message": "Die Einstellungen wurden gespeichert, aber die Erweiterung darf nicht auf $HOST$ zugreifen. Erlaube es in den Erweiterungseinstellungen von Safari.",
+		"placeholders": {
+			"host": {
+				"content": "$1"
+			}
+		}
+	},
+	"connectedDomainNotAllowed": {
+		"message": "Verbunden, aber du darfst in $DOMAIN$ keine Aliasse erstellen. Verfügbar: $DOMAINS$.",
+		"placeholders": {
+			"domain": {
+				"content": "$1"
+			},
+			"domains": {
+				"content": "$2"
+			}
+		}
+	},
+	"connected": {
+		"message": "Verbunden als $USER$. Verfügbare Domains: $DOMAINS$.",
+		"placeholders": {
+			"user": {
+				"content": "$1"
+			},
+			"domains": {
+				"content": "$2"
+			}
+		}
+	},
+	"connectionFailed": {
+		"message": "Die Einstellungen wurden gespeichert, aber die Verbindung ist fehlgeschlagen: $ERROR$",
+		"placeholders": {
+			"error": {
+				"content": "$1"
+			}
+		}
+	},
+	"errorUrlInvalid": {
+		"message": "Die Postfix-Admin-URL ist ungültig."
+	},
+	"errorUrlProtocol": {
+		"message": "Die Postfix-Admin-URL muss mit http:// oder https:// beginnen."
+	},
+	"errorNetwork": {
+		"message": "Postfix Admin ist unter $URL$ nicht erreichbar ($ERROR$). Prüfe die URL und ob die Erweiterung auf diese Website zugreifen darf.",
+		"placeholders": {
+			"url": {
+				"content": "$1"
+			},
+			"error": {
+				"content": "$2"
+			}
+		}
+	},
+	"errorHttp": {
+		"message": "Postfix Admin hat mit HTTP $STATUS$ geantwortet.",
+		"placeholders": {
+			"status": {
+				"content": "$1"
+			}
+		}
+	},
+	"errorNoLoginForm": {
+		"message": "Unter $URL$ gibt es kein Anmeldeformular von Postfix Admin.",
+		"placeholders": {
+			"url": {
+				"content": "$1"
+			}
+		}
+	},
+	"errorMfa": {
+		"message": "Dieses Konto nutzt Zwei-Faktor-Authentifizierung, die die Erweiterung nicht unterstützt. Verwende ein Admin-Konto ohne TOTP."
+	},
+	"errorLogin": {
+		"message": "Die Anmeldung bei Postfix Admin ist fehlgeschlagen."
+	},
+	"errorNoAliasForm": {
+		"message": "Postfix Admin hat das Formular zum Hinzufügen eines Alias nicht angezeigt. Ist das ein Admin-Konto?"
+	},
+	"errorDomain": {
+		"message": "Du darfst in der Domain $DOMAIN$ keine Aliasse erstellen.",
+		"placeholders": {
+			"domain": {
+				"content": "$1"
+			}
+		}
+	},
+	"errorNoTarget": {
+		"message": "Es gibt kein Weiterleitungsziel. Lege eines in den Einstellungen der Erweiterung fest."
+	},
+	"errorNotCreated": {
+		"message": "Postfix Admin hat den Alias nicht erstellt."
+	}
+}

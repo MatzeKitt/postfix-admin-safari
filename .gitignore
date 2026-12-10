@@ -1,0 +1,8 @@
+node_modules/
+tests/.postfixadmin/
+xcode/**/xcuserdata/
+xcode/**/*.xcuserstate
+build/
+DerivedData/
+.DS_Store
+.claude/settings.local.json

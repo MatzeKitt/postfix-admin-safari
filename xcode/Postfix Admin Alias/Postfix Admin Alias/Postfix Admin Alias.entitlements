@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- The sandbox and outgoing connections are set as build settings (ENABLE_APP_SANDBOX,
+	     ENABLE_OUTGOING_NETWORK_CONNECTIONS), which Xcode merges with this file. -->
+	<!-- Lets the sandboxed app talk to Sparkle's installer, which runs outside the sandbox to
+	     replace the app. See SUEnableInstallerLauncherService in Info.plist. -->
+	<key>com.apple.security.temporary-exception.mach-lookup.global-name</key>
+	<array>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER)-spks</string>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER)-spki</string>
+	</array>
+</dict>
+</plist>

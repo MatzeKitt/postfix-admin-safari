@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>SFSafariWebExtensionConverterVersion</key>
+	<string>27.1</string>
+	<!-- Sparkle. The feed is the appcast attached to the latest GitHub release; see
+	     .github/workflows/release.yml. -->
+	<key>SUFeedURL</key>
+	<string>https://github.com/MatzeKitt/postfix-admin-safari/releases/latest/download/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>HcycPIZ78CMSj4S4Gdxi8Cx6hD/TgclvBIvyhStSQdI=</string>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<!-- The sandbox keeps the app from replacing itself, so Sparkle hands the installation to
+	     its bundled XPC service. Needs the mach-lookup exceptions in the entitlements. -->
+	<key>SUEnableInstallerLauncherService</key>
+	<true/>
+</dict>
+</plist>

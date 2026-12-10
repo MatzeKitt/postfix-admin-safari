@@ -1,0 +1,640 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8C725AF6308D2D8E008C91CC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C725AF5308D2D8E008C91CC /* AppDelegate.swift */; };
+		8C725AFA308D2D8E008C91CC /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 8C725AF8308D2D8E008C91CC /* Main.html */; };
+		8C725AFC308D2D8E008C91CC /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 8C725AFB308D2D8E008C91CC /* Icon.png */; };
+		8C725AFE308D2D8E008C91CC /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 8C725AFD308D2D8E008C91CC /* Style.css */; };
+		8C725B00308D2D8E008C91CC /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 8C725AFF308D2D8E008C91CC /* Script.js */; };
+		8C725B02308D2D8E008C91CC /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C725B01308D2D8E008C91CC /* ViewController.swift */; };
+		8C725B05308D2D8E008C91CC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8C725B03308D2D8E008C91CC /* Main.storyboard */; };
+		8C725B07308D2D8F008C91CC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8C725B06308D2D8F008C91CC /* Assets.xcassets */; };
+		8C725B0E308D2D8F008C91CC /* Postfix Admin Alias Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 8C725B0D308D2D8F008C91CC /* Postfix Admin Alias Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8C725B13308D2D8F008C91CC /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C725B12308D2D8F008C91CC /* SafariWebExtensionHandler.swift */; };
+		8C725B25308D2D8F008C91CC /* options in Resources */ = {isa = PBXBuildFile; fileRef = 8C725B1F308D2D8F008C91CC /* options */; };
+		8C725B26308D2D8F008C91CC /* popup in Resources */ = {isa = PBXBuildFile; fileRef = 8C725B20308D2D8F008C91CC /* popup */; };
+		8C725B27308D2D8F008C91CC /* images in Resources */ = {isa = PBXBuildFile; fileRef = 8C725B21308D2D8F008C91CC /* images */; };
+		8C725B28308D2D8F008C91CC /* shared.css in Resources */ = {isa = PBXBuildFile; fileRef = 8C725B22308D2D8F008C91CC /* shared.css */; };
+		8C725BF1308D2D8F008C91CC /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 8C725BF0308D2D8F008C91CC /* background.js */; };
+		8C725B29308D2D8F008C91CC /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 8C725B23308D2D8F008C91CC /* manifest.json */; };
+		8C725B2A308D2D8F008C91CC /* lib in Resources */ = {isa = PBXBuildFile; fileRef = 8C725B24308D2D8F008C91CC /* lib */; };
+		8C725BF3308D2D8F008C91CC /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 8C725BF2308D2D8F008C91CC /* _locales */; };
+		8C725C01308D2D8F008C91CC /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = 8C725C03308D2D8F008C91CC /* Sparkle */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8C725B0F308D2D8F008C91CC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8C725AEA308D2D8D008C91CC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8C725B0C308D2D8F008C91CC;
+			remoteInfo = "Postfix Admin Alias Extension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8C725B1A308D2D8F008C91CC /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				8C725B0E308D2D8F008C91CC /* Postfix Admin Alias Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		8C725AF2308D2D8E008C91CC /* Postfix Admin Alias.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Postfix Admin Alias.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C725AF5308D2D8E008C91CC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		8C725AF9308D2D8E008C91CC /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		8C725AFB308D2D8E008C91CC /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		8C725AFD308D2D8E008C91CC /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		8C725AFF308D2D8E008C91CC /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		8C725B01308D2D8E008C91CC /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		8C725B04308D2D8E008C91CC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		8C725B06308D2D8F008C91CC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8C725B08308D2D8F008C91CC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8C725B0D308D2D8F008C91CC /* Postfix Admin Alias Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Postfix Admin Alias Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C725B12308D2D8F008C91CC /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		8C725B14308D2D8F008C91CC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8C725B1F308D2D8F008C91CC /* options */ = {isa = PBXFileReference; lastKnownFileType = folder; name = options; path = ../../../extension/options; sourceTree = "<group>"; };
+		8C725B20308D2D8F008C91CC /* popup */ = {isa = PBXFileReference; lastKnownFileType = folder; name = popup; path = ../../../extension/popup; sourceTree = "<group>"; };
+		8C725B21308D2D8F008C91CC /* images */ = {isa = PBXFileReference; lastKnownFileType = folder; name = images; path = ../../../extension/images; sourceTree = "<group>"; };
+		8C725B22308D2D8F008C91CC /* shared.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = shared.css; path = ../../../extension/shared.css; sourceTree = "<group>"; };
+		8C725BF0308D2D8F008C91CC /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = ../../../extension/background.js; sourceTree = "<group>"; };
+		8C725B23308D2D8F008C91CC /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = ../../../extension/manifest.json; sourceTree = "<group>"; };
+		8C725B24308D2D8F008C91CC /* lib */ = {isa = PBXFileReference; lastKnownFileType = folder; name = lib; path = ../../../extension/lib; sourceTree = "<group>"; };
+		8C725BF2308D2D8F008C91CC /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = ../../../extension/_locales; sourceTree = "<group>"; };
+		8C725C04308D2D8F008C91CC /* Postfix Admin Alias.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Postfix Admin Alias.entitlements"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8C725AEF308D2D8E008C91CC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				8C725C01308D2D8F008C91CC /* Sparkle in Frameworks */,
+			);
+		};
+		8C725B0A308D2D8F008C91CC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8C725AE9308D2D8D008C91CC = {
+			isa = PBXGroup;
+			children = (
+				8C725AF4308D2D8E008C91CC /* Postfix Admin Alias */,
+				8C725B11308D2D8F008C91CC /* Postfix Admin Alias Extension */,
+				8C725AF3308D2D8E008C91CC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8C725AF3308D2D8E008C91CC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8C725AF2308D2D8E008C91CC /* Postfix Admin Alias.app */,
+				8C725B0D308D2D8F008C91CC /* Postfix Admin Alias Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8C725AF4308D2D8E008C91CC /* Postfix Admin Alias */ = {
+			isa = PBXGroup;
+			children = (
+				8C725AF5308D2D8E008C91CC /* AppDelegate.swift */,
+				8C725B01308D2D8E008C91CC /* ViewController.swift */,
+				8C725B03308D2D8E008C91CC /* Main.storyboard */,
+				8C725B06308D2D8F008C91CC /* Assets.xcassets */,
+				8C725B08308D2D8F008C91CC /* Info.plist */,
+				8C725C04308D2D8F008C91CC /* Postfix Admin Alias.entitlements */,
+				8C725AF7308D2D8E008C91CC /* Resources */,
+			);
+			path = "Postfix Admin Alias";
+			sourceTree = "<group>";
+		};
+		8C725AF7308D2D8E008C91CC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8C725AF8308D2D8E008C91CC /* Main.html */,
+				8C725AFB308D2D8E008C91CC /* Icon.png */,
+				8C725AFD308D2D8E008C91CC /* Style.css */,
+				8C725AFF308D2D8E008C91CC /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8C725B11308D2D8F008C91CC /* Postfix Admin Alias Extension */ = {
+			isa = PBXGroup;
+			children = (
+				8C725B1E308D2D8F008C91CC /* Resources */,
+				8C725B12308D2D8F008C91CC /* SafariWebExtensionHandler.swift */,
+				8C725B14308D2D8F008C91CC /* Info.plist */,
+			);
+			path = "Postfix Admin Alias Extension";
+			sourceTree = "<group>";
+		};
+		8C725B1E308D2D8F008C91CC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8C725B1F308D2D8F008C91CC /* options */,
+				8C725B20308D2D8F008C91CC /* popup */,
+				8C725B21308D2D8F008C91CC /* images */,
+				8C725B22308D2D8F008C91CC /* shared.css */,
+				8C725BF0308D2D8F008C91CC /* background.js */,
+				8C725B23308D2D8F008C91CC /* manifest.json */,
+				8C725B24308D2D8F008C91CC /* lib */,
+				8C725BF2308D2D8F008C91CC /* _locales */,
+			);
+			name = Resources;
+			path = "Postfix Admin Alias Extension";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8C725AF1308D2D8E008C91CC /* Postfix Admin Alias */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C725B1B308D2D8F008C91CC /* Build configuration list for PBXNativeTarget "Postfix Admin Alias" */;
+			buildPhases = (
+				8C725AEE308D2D8E008C91CC /* Sources */,
+				8C725AEF308D2D8E008C91CC /* Frameworks */,
+				8C725AF0308D2D8E008C91CC /* Resources */,
+				8C725B1A308D2D8F008C91CC /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8C725B10308D2D8F008C91CC /* PBXTargetDependency */,
+			);
+			name = "Postfix Admin Alias";
+			packageProductDependencies = (
+				8C725C03308D2D8F008C91CC /* Sparkle */,
+			);
+			productName = "Postfix Admin Alias";
+			productReference = 8C725AF2308D2D8E008C91CC /* Postfix Admin Alias.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8C725B0C308D2D8F008C91CC /* Postfix Admin Alias Extension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8C725B17308D2D8F008C91CC /* Build configuration list for PBXNativeTarget "Postfix Admin Alias Extension" */;
+			buildPhases = (
+				8C725B09308D2D8F008C91CC /* Sources */,
+				8C725B0A308D2D8F008C91CC /* Frameworks */,
+				8C725B0B308D2D8F008C91CC /* Resources */,
+			);
+			buildRules = (
+			);
+			name = "Postfix Admin Alias Extension";
+			productName = "Postfix Admin Alias Extension";
+			productReference = 8C725B0D308D2D8F008C91CC /* Postfix Admin Alias Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8C725AEA308D2D8D008C91CC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2710;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					8C725AF1308D2D8E008C91CC = {
+						CreatedOnToolsVersion = 27.1;
+					};
+					8C725B0C308D2D8F008C91CC = {
+						CreatedOnToolsVersion = 27.1;
+					};
+				};
+			};
+			buildConfigurationList = 8C725AED308D2D8D008C91CC /* Build configuration list for PBXProject "Postfix Admin Alias" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8C725AE9308D2D8D008C91CC;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8C725C02308D2D8F008C91CC /* XCRemoteSwiftPackageReference "Sparkle" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8C725AF3308D2D8E008C91CC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8C725AF1308D2D8E008C91CC /* Postfix Admin Alias */,
+				8C725B0C308D2D8F008C91CC /* Postfix Admin Alias Extension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8C725AF0308D2D8E008C91CC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				8C725AFC308D2D8E008C91CC /* Icon.png in Resources */,
+				8C725B05308D2D8E008C91CC /* Main.storyboard in Resources */,
+				8C725B00308D2D8E008C91CC /* Script.js in Resources */,
+				8C725AFA308D2D8E008C91CC /* Main.html in Resources */,
+				8C725B07308D2D8F008C91CC /* Assets.xcassets in Resources */,
+				8C725AFE308D2D8E008C91CC /* Style.css in Resources */,
+			);
+		};
+		8C725B0B308D2D8F008C91CC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				8C725B2A308D2D8F008C91CC /* lib in Resources */,
+				8C725BF3308D2D8F008C91CC /* _locales in Resources */,
+				8C725B28308D2D8F008C91CC /* shared.css in Resources */,
+				8C725BF1308D2D8F008C91CC /* background.js in Resources */,
+				8C725B27308D2D8F008C91CC /* images in Resources */,
+				8C725B29308D2D8F008C91CC /* manifest.json in Resources */,
+				8C725B25308D2D8F008C91CC /* options in Resources */,
+				8C725B26308D2D8F008C91CC /* popup in Resources */,
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8C725AEE308D2D8E008C91CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				8C725B02308D2D8E008C91CC /* ViewController.swift in Sources */,
+				8C725AF6308D2D8E008C91CC /* AppDelegate.swift in Sources */,
+			);
+		};
+		8C725B09308D2D8F008C91CC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				8C725B13308D2D8F008C91CC /* SafariWebExtensionHandler.swift in Sources */,
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8C725B10308D2D8F008C91CC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8C725B0C308D2D8F008C91CC /* Postfix Admin Alias Extension */;
+			targetProxy = 8C725B0F308D2D8F008C91CC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		8C725AF8308D2D8E008C91CC /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8C725AF9308D2D8E008C91CC /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		8C725B03308D2D8E008C91CC /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				8C725B04308D2D8E008C91CC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		8C725B15308D2D8F008C91CC /* Debug configuration for PBXProject "Postfix Admin Alias" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8C725B16308D2D8F008C91CC /* Release configuration for PBXProject "Postfix Admin Alias" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		8C725B18308D2D8F008C91CC /* Debug configuration for PBXNativeTarget "Postfix Admin Alias Extension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QR2CW5GWB2;
+				CURRENT_PROJECT_VERSION = "$(MARKETING_VERSION)";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Postfix Admin Alias Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Postfix Admin Alias Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 0.1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = yt.epiph.PostfixAdminAlias.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8C725B19308D2D8F008C91CC /* Release configuration for PBXNativeTarget "Postfix Admin Alias Extension" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QR2CW5GWB2;
+				CURRENT_PROJECT_VERSION = "$(MARKETING_VERSION)";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Postfix Admin Alias Extension/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Postfix Admin Alias Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MARKETING_VERSION = 0.1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = yt.epiph.PostfixAdminAlias.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8C725B1C308D2D8F008C91CC /* Debug configuration for PBXNativeTarget "Postfix Admin Alias" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Postfix Admin Alias/Postfix Admin Alias.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QR2CW5GWB2;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = "$(MARKETING_VERSION)";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Postfix Admin Alias/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Postfix Admin Alias";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				INFOPLIST_KEY_NSViewGestureRecognizerIsExclusive = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = yt.epiph.PostfixAdminAlias;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8C725B1D308D2D8F008C91CC /* Release configuration for PBXNativeTarget "Postfix Admin Alias" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Postfix Admin Alias/Postfix Admin Alias.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QR2CW5GWB2;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = "$(MARKETING_VERSION)";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Postfix Admin Alias/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Postfix Admin Alias";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				INFOPLIST_KEY_NSViewGestureRecognizerIsExclusive = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = yt.epiph.PostfixAdminAlias;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8C725AED308D2D8D008C91CC /* Build configuration list for PBXProject "Postfix Admin Alias" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C725B15308D2D8F008C91CC /* Debug configuration for PBXProject "Postfix Admin Alias" */,
+				8C725B16308D2D8F008C91CC /* Release configuration for PBXProject "Postfix Admin Alias" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		8C725B17308D2D8F008C91CC /* Build configuration list for PBXNativeTarget "Postfix Admin Alias Extension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C725B18308D2D8F008C91CC /* Debug configuration for PBXNativeTarget "Postfix Admin Alias Extension" */,
+				8C725B19308D2D8F008C91CC /* Release configuration for PBXNativeTarget "Postfix Admin Alias Extension" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		8C725B1B308D2D8F008C91CC /* Build configuration list for PBXNativeTarget "Postfix Admin Alias" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C725B1C308D2D8F008C91CC /* Debug configuration for PBXNativeTarget "Postfix Admin Alias" */,
+				8C725B1D308D2D8F008C91CC /* Release configuration for PBXNativeTarget "Postfix Admin Alias" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8C725C02308D2D8F008C91CC /* XCRemoteSwiftPackageReference "Sparkle" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sparkle-project/Sparkle";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8C725C03308D2D8F008C91CC /* Sparkle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8C725C02308D2D8F008C91CC /* XCRemoteSwiftPackageReference "Sparkle" */;
+			productName = Sparkle;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8C725AEA308D2D8D008C91CC /* Project object */;
+	validationLevel = 1;
+}
