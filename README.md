@@ -18,7 +18,7 @@ Postfix Admin has no API, so the extension uses the regular admin web interface 
 
 ## Installation
 
-Download `PostfixAdminAlias-x.y.z.zip` from the [latest release](https://github.com/MatzeKitt/postfix-admin-safari/releases/latest), move `Postfix Admin Alias.app` to Applications and launch it once, so macOS registers the extension. Then enable the extension in Safari → Settings → Extensions. Releases are signed with Developer ID and notarized, so the app opens without a Gatekeeper warning.
+Download `PostfixAdminAlias-x.y.z.dmg` from the [latest release](https://github.com/MatzeKitt/postfix-admin-safari/releases/latest), open it, drag `Postfix Admin Alias.app` to Applications and launch it once, so macOS registers the extension. Then enable the extension in Safari → Settings → Extensions. Releases are signed with Developer ID and notarized, so the app opens without a Gatekeeper warning.
 
 After that, the app updates itself with [Sparkle](https://sparkle-project.org). It checks when you open it, at most once a day, or whenever you choose Postfix Admin Alias → Check for Updates…. Since the app only needs to run to set up the extension, open it now and then to get updates. Debug builds never check, so a build from Xcode isn't replaced by a downloaded release.
 
@@ -86,7 +86,7 @@ git tag -a v1.2.3 -m "Release notes in Markdown"
 git push origin v1.2.3
 ```
 
-The [release workflow](.github/workflows/release.yml) uses the tag as the version of the app and the extension (`MARKETING_VERSION` and `CURRENT_PROJECT_VERSION`), so tags must look like `v1.2.3`. The release notes come from the tag message. A lightweight tag gets a list of commits since the previous tag instead. The workflow publishes the zipped app together with `appcast.xml`, the Sparkle feed the app reads from the latest release.
+The [release workflow](.github/workflows/release.yml) uses the tag as the version of the app and the extension (`MARKETING_VERSION` and `CURRENT_PROJECT_VERSION`), so tags must look like `v1.2.3`. The release notes come from the tag message. A lightweight tag gets a list of commits since the previous tag instead. The workflow publishes the app in a disk image together with `appcast.xml`, the Sparkle feed the app reads from the latest release.
 
 The workflow runs on GitHub's `xcode-27` runner, as the project needs Xcode 27. It signs the app and the extension with the Developer ID Application certificate and the hardened runtime, exports the archive with [ExportOptions-DeveloperID.plist](xcode/ExportOptions-DeveloperID.plist), which re-signs Sparkle's nested helpers, and then notarizes it and staples the ticket. That needs these repository secrets:
 
