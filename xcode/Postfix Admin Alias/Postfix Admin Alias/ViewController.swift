@@ -26,6 +26,8 @@ class ViewController: NSViewController, WKNavigationDelegate, WKScriptMessageHan
     }
 
     func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
+        webView.evaluateJavaScript("showCrashReports(\(CrashReporter.isEnabled))")
+
         SFSafariExtensionManager.getStateOfSafariExtension(withIdentifier: extensionBundleIdentifier) { (state, error) in
             guard let state = state, error == nil else {
                 // Insert code to inform the user that something went wrong.
@@ -42,6 +44,11 @@ class ViewController: NSViewController, WKNavigationDelegate, WKScriptMessageHan
     }
 
     func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
+        if let setting = message.body as? [String: Bool], let sendsCrashReports = setting["sendsCrashReports"] {
+            UserDefaults.standard.set(sendsCrashReports, forKey: CrashReporter.enabledKey)
+            return
+        }
+
         if (message.body as! String != "open-preferences") {
             return;
         }

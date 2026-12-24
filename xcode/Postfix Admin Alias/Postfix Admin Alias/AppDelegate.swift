@@ -25,6 +25,10 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         return SPUStandardUpdaterController(startingUpdater: starts, updaterDelegate: nil, userDriverDelegate: nil)
     }()
 
+    func applicationWillFinishLaunching(_ notification: Notification) {
+        CrashReporter.start()
+    }
+
     func applicationDidFinishLaunching(_ notification: Notification) {
         addCheckForUpdatesMenuItem()
     }

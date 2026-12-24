@@ -47,6 +47,23 @@ When you save, the extension asks Safari for access to the Postfix Admin host, l
 
 The password is stored in the extension's local storage on this Mac, not in the Keychain.
 
+## Crash reports
+
+When the app crashes, it sends a report to the developer the next time it starts, so the crash can be fixed. To turn that off, open it and uncheck "Send crash reports".
+
+The reports go to `rustrak.kittmedia.com`, the developer's own server. It runs [Rustrak](https://rustrak.dev), an open source error tracker, so no third party receives them. The app creates them with the [Sentry SDK](https://github.com/getsentry/sentry-cocoa).
+
+A report contains:
+
+- where in the code the app crashed, and what its other threads were doing at that moment
+- the error message, and the file paths of the app and the system libraries it uses (on a Mac, these contain your user name if the app is in your home folder)
+- the version of the app and when it was started
+- the device model, the system version, the region setting and the memory
+
+It contains no account and no ID of you or your device. As with every connection, the server sees the IP address the report comes from. Nothing is sent unless the app crashes: no usage statistics, no network requests and no screenshots. The extension itself, which runs in Safari, sends no reports.
+
+For development: [`CrashReporter.swift`](xcode/Postfix%20Admin%20Alias/Postfix%20Admin%20Alias/CrashReporter.swift) is the same in all of the developer's apps, and [`CrashReporterDSN.swift`](xcode/Postfix%20Admin%20Alias/Postfix%20Admin%20Alias/CrashReporterDSN.swift) names the Rustrak project the reports go to, one per app and platform. Debug builds report nothing, unless they get a DSN in the environment variable `CRASH_REPORTER_DSN`. Then `kill -SEGV <pid>` makes a report to try it with. Crashes aren't reported while a debugger is attached.
+
 ## Development
 
 ```sh

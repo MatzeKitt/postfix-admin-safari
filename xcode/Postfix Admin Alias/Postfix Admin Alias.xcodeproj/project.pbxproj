@@ -26,6 +26,9 @@
 		8C725B2A308D2D8F008C91CC /* lib in Resources */ = {isa = PBXBuildFile; fileRef = 8C725B24308D2D8F008C91CC /* lib */; };
 		8C725BF3308D2D8F008C91CC /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 8C725BF2308D2D8F008C91CC /* _locales */; };
 		8C725C01308D2D8F008C91CC /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = 8C725C03308D2D8F008C91CC /* Sparkle */; };
+		8C725C08308D2D8F008C91CC /* CrashReporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C725C05308D2D8F008C91CC /* CrashReporter.swift */; };
+		8C725C09308D2D8F008C91CC /* CrashReporterDSN.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C725C06308D2D8F008C91CC /* CrashReporterDSN.swift */; };
+		8C725C0B308D2D8F008C91CC /* Sentry in Frameworks */ = {isa = PBXBuildFile; productRef = 8C725C0A308D2D8F008C91CC /* Sentry */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -73,6 +76,8 @@
 		8C725B24308D2D8F008C91CC /* lib */ = {isa = PBXFileReference; lastKnownFileType = folder; name = lib; path = ../../../extension/lib; sourceTree = "<group>"; };
 		8C725BF2308D2D8F008C91CC /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = ../../../extension/_locales; sourceTree = "<group>"; };
 		8C725C04308D2D8F008C91CC /* Postfix Admin Alias.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Postfix Admin Alias.entitlements"; sourceTree = "<group>"; };
+		8C725C05308D2D8F008C91CC /* CrashReporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrashReporter.swift; sourceTree = "<group>"; };
+		8C725C06308D2D8F008C91CC /* CrashReporterDSN.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrashReporterDSN.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -80,6 +85,7 @@
 			isa = PBXFrameworksBuildPhase;
 			files = (
 				8C725C01308D2D8F008C91CC /* Sparkle in Frameworks */,
+				8C725C0B308D2D8F008C91CC /* Sentry in Frameworks */,
 			);
 		};
 		8C725B0A308D2D8F008C91CC /* Frameworks */ = {
@@ -113,6 +119,8 @@
 			children = (
 				8C725AF5308D2D8E008C91CC /* AppDelegate.swift */,
 				8C725B01308D2D8E008C91CC /* ViewController.swift */,
+				8C725C05308D2D8F008C91CC /* CrashReporter.swift */,
+				8C725C06308D2D8F008C91CC /* CrashReporterDSN.swift */,
 				8C725B03308D2D8E008C91CC /* Main.storyboard */,
 				8C725B06308D2D8F008C91CC /* Assets.xcassets */,
 				8C725B08308D2D8F008C91CC /* Info.plist */,
@@ -179,6 +187,7 @@
 			name = "Postfix Admin Alias";
 			packageProductDependencies = (
 				8C725C03308D2D8F008C91CC /* Sparkle */,
+				8C725C0A308D2D8F008C91CC /* Sentry */,
 			);
 			productName = "Postfix Admin Alias";
 			productReference = 8C725AF2308D2D8E008C91CC /* Postfix Admin Alias.app */;
@@ -228,6 +237,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				8C725C02308D2D8F008C91CC /* XCRemoteSwiftPackageReference "Sparkle" */,
+				8C725C07308D2D8F008C91CC /* XCRemoteSwiftPackageReference "Sentry" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 8C725AF3308D2D8E008C91CC /* Products */;
@@ -271,6 +281,8 @@
 		8C725AEE308D2D8E008C91CC /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			files = (
+				8C725C08308D2D8F008C91CC /* CrashReporter.swift in Sources */,
+				8C725C09308D2D8F008C91CC /* CrashReporterDSN.swift in Sources */,
 				8C725B02308D2D8E008C91CC /* ViewController.swift in Sources */,
 				8C725AF6308D2D8E008C91CC /* AppDelegate.swift in Sources */,
 			);
@@ -625,6 +637,14 @@
 				minimumVersion = 2.10.0;
 			};
 		};
+		8C725C07308D2D8F008C91CC /* XCRemoteSwiftPackageReference "Sentry" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/getsentry/sentry-cocoa";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.38.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -632,6 +652,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 8C725C02308D2D8F008C91CC /* XCRemoteSwiftPackageReference "Sparkle" */;
 			productName = Sparkle;
+		};
+		8C725C0A308D2D8F008C91CC /* Sentry */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8C725C07308D2D8F008C91CC /* XCRemoteSwiftPackageReference "Sentry" */;
+			productName = Sentry;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
