@@ -43,3 +43,13 @@ body.state-off :is(.state-on, .state-unknown) {
 button {
     font-size: 1em;
 }
+
+.crash-reports {
+    max-width: 340px;
+}
+
+.crash-reports small {
+    display: block;
+    margin-top: 4px;
+    opacity: 0.6;
+}
